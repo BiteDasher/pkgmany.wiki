@@ -71,9 +71,12 @@ Examples: firefox-bin file in pkgmany-storage repository
 ***
 # Commands
 `unpack() {` \
-`}` command to unpack and move source dirs. By default if not declared:
+`}` Command to unpack and move source dirs. By default if not declared:
 
 `tar -xf $srcdir/* -C $srcdir/`
 
 `package() {` \
 `}` Command for build instructions. By default if not declared: nothing
+
+`newver() {` \
+`}` Command for overwrite debver. Useful for **git** packages. By default if not declared: nothing
