@@ -20,7 +20,7 @@
 `maintainer` : Package maintainer _Artemii Sudakov <finziyr@yandex.ru>_ \
 `debdesc` : Package description — _Description: Safe and easy web browser from Mozilla_
 ***
-**control file(massives)** \
+**control file(arrays)** \
 `sources` : List of required files to build the package \
 `sources=("wget:firefox.tar.bz2:https://ftp.mozilla.org/pub/firefox/releases/$debver/linux-x86_64/en- US/firefox-$debver.tar.bz2")` \
 > sources=('download_method:file/dir_save_to:download_url' 'downlo...')
