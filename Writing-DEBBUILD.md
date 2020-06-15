@@ -22,7 +22,7 @@
 ***
 **control file(arrays)** \
 `sources` : List of required files to build the package \
-`sources=("wget:firefox.tar.bz2:https://ftp.mozilla.org/pub/firefox/releases/$debver/linux-x86_64/en- US/firefox-$debver.tar.bz2")` \
+`sources=("wget:firefox.tar.bz2:https://ftp.mozilla.org/pub/firefox/releases/$debver/linux-x86_64/en- US/firefox-$debver.tar.bz2")`
 > sources=('download_method:file/dir_save_to:download_url' 'downlo...')
 
 _Possible download methods_:
@@ -31,15 +31,15 @@ _Possible download methods_:
 3. git (cloning)
 
 `sha256sums` : List of sha256 hash-sums to check each downloaded line in order \
-`sha256sums=('03859fd56f79cb520e30bae2433b6f61f806c8f95e7576092894eb1d644e6ff1')` \
+`sha256sums=('03859fd56f79cb520e30bae2433b6f61f806c8f95e7576092894eb1d644e6ff1')`
 > sha256sums=('one' 'two' 'three')
 
 `manydeps` : List of pkgmany-storage depedencies \
-`manydeps=('gtk3' 'wayland')` \
+`manydeps=('gtk3' 'wayland')`
 > manydeps=('firstpackage' 'secondpackage' 'thirdpackage')
 
 `makedepends` : List of package dependencies required for building \
-`makedepends=('bash' 'valac' 'pkgconfig')` \
+`makedepends=('bash' 'valac' 'pkgconfig')`
 > makedepends=('firstpackage' 'secondpackage' 'thirdpackage')
 ***
 **copyright file(variables)** \
