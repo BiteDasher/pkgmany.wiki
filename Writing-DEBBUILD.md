@@ -17,7 +17,7 @@
 `debrep` : Package replaces with other package(s) — _Replaces: google-chrome_ \
 `debdeps` : Package dependencies — _Depends: pulseaudio, xorg-xserver_ \
 `url` : Package original home url \
-`maintainer` : Package maintainer _Artemii Sudakov <finziyr@yandex.ru>_ \
+`maintainer` : Package maintainer — _Artemii Sudakov <finziyr@yandex.ru>_ \
 `debdesc` : Package description — _Description: Safe and easy web browser from Mozilla_
 ***
 **control file(arrays)** \
