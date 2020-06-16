@@ -31,7 +31,7 @@ _Possible download methods_:
 3. git (cloning)
 
 `sha256sums` : List of sha256 hash-sums to check each downloaded line in order \
-`sha256sums=('03859fd56f79cb520e30bae2433b6f61f806c8f95e7576092894eb1d644e6ff1')`
+`sha256sums=('03859fd56f79cb520e30bae2433b6f61f806c8f95e7576092894eb1d644e6ff1' 'SKIP')`
 > sha256sums=('one' 'two' 'three')
 
 `manydeps` : List of pkgmany-storage depedencies \
