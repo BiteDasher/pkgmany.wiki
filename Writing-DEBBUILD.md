@@ -75,6 +75,9 @@ Examples: firefox-bin file in pkgmany-storage repository
 
 `tar -xf $srcdir/* -C $srcdir/`
 
+`addfiles() {` \
+`}` Command to add additional files for package. For example, .desktop or .patch. By default if not declared: nothing
+
 `package() {` \
 `}` Command for build instructions. By default if not declared: nothing
 
