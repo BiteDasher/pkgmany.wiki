@@ -83,3 +83,8 @@ Examples: firefox-bin file in pkgmany-storage repository
 
 `newver() {` \
 `}` Command for overwrite debver. Useful for **git** packages(also, used only in .deb creating function. If you want to overwrite the variable in the script yourself, use something of your own). By default if not declared: nothing
+
+# Reccomendations
+**Try to create files in function `addfiles` only inside `$srcdir`**
+
+**Do not use command `mv` to move files from function `addfiles` or from directory `$srcdir`. Instead, use the `install` or `cp` command. (man install; man cp)**
