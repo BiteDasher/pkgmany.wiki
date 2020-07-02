@@ -58,6 +58,7 @@ _Possible download methods_:
 **other variables** \
 `pkgdir` : **build_dir/$debname/** \
 `srcdir` : **build_dir/$debname-source/** \
+`_rev`   : **(optional, if required specify the type of package version)** `_rev=stable; debname=opera-${_rev}` or something like this. \
 `debpkg` : Only download deb and install(without compiling/building)
 > An example file of this type
 ```
