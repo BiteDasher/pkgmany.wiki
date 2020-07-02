@@ -58,7 +58,7 @@ _Possible download methods_:
 **other variables** \
 `pkgdir` : **build_dir/$debname/** \
 `srcdir` : **build_dir/$debname-source/** \
-`_rev`   : **(optional, if required specify the type of package version)** `_rev=stable` or something like this. This option will be used after creating the package. When writing to the debmany registry, this `${debmany}` will turn into this `${debmany}-${_rev}`. If you still do not understand what it is, check the `opera-developer` file at [pkgmany-storage](https://github.com/BiteDasher/pkgmany-storage/blob/storage/opera-developer) repository
+`_rev`   : **(optional, if required specify the type of package version)** `_rev=stable` or something like this. This option will be used after creating the package. When writing to the control file inside DEBIAN direcotry, this `${debmany}` will turn into this `${debmany}-${_rev}`. If you still do not understand what it is, check the `opera-developer` file at [pkgmany-storage](https://github.com/BiteDasher/pkgmany-storage/blob/storage/opera-developer) repository.
 `debpkg` : Only download deb and install(without compiling/building)
 > An example file of this type
 ```
